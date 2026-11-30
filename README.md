@@ -6,7 +6,7 @@
 
 ### Data Analysis & Content Development @ [CI-Analytics](https://github.com/CI-Analytics)
 - Management & Data Analytics Software Development
-- Project Development
+- Project Development, Automation & Optimization
 - Marketing Engineering
 
 #### *In active development*:
