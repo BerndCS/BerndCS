@@ -25,7 +25,7 @@
 - Minecraft server management & feature development
 
 #### *In active development*:
-  boom-world-map&nbsp;» **v1.0** `██████████          ` 50%  
+  boom-world-map&nbsp;» **v1.0** `████████████████████` 100%  
   boom-anti-cheat &nbsp;&nbsp;» **v1.0** `██████████          ` 50%  
   small-update &nbsp;&nbsp; &nbsp;» **v1.3.12** `████████████████████` 100%    
   wiki (website)&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; » **v1.0** `████████████████████` 100%  
