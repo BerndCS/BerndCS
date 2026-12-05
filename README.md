@@ -26,7 +26,7 @@
 
 #### *In active development*:
   boom-world-map&nbsp;» **v1.0** `████████████████████` 100%  
-  boom-anti-cheat &nbsp;&nbsp;» **v1.0** `██████████          ` 50%  
+  boom-anti-cheat &nbsp;&nbsp;» **v1.0** `███████████         ` 60%  
   small-update &nbsp;&nbsp; &nbsp;» **v1.3.12** `████████████████████` 100%    
   wiki (website)&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; » **v1.0** `████████████████████` 100%  
   website overhaul&nbsp; » **v2.0** `████████████████████` 100%
